@@ -1,0 +1,468 @@
+{
+  "mod_elements": [
+    {
+      "name": "Poop",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poop",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Poopblok",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopblok",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/blockstates/poopblok.json",
+          "src/main/java/net/mcreator/poopmen/block/PoopblokBlock.java",
+          "src/main/resources/data/poopmen/loot_tables/blocks/poopblok.json",
+          "src/main/resources/assets/poopmen/models/block/poopblok.json",
+          "src/main/resources/assets/poopmen/models/item/poopblok.json"
+        ]
+      }
+    },
+    {
+      "name": "Poopflore",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopflore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/block/poopflore.json",
+          "src/main/resources/assets/poopmen/blockstates/poopflore.json",
+          "src/main/java/net/mcreator/poopmen/block/PoopfloreBlock.java",
+          "src/main/resources/assets/poopmen/models/item/poopflore.json",
+          "src/main/resources/data/poopmen/worldgen/configured_feature/poopflore.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/poopflore.json",
+          "src/main/resources/data/poopmen/forge/biome_modifier/poopflore_biome_modifier.json",
+          "src/main/resources/data/poopmen/worldgen/placed_feature/poopflore.json"
+        ]
+      }
+    },
+    {
+      "name": "Poopwood",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopwood",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/block/poopwood.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/poopwood.json",
+          "src/main/resources/assets/poopmen/blockstates/poopwood.json",
+          "src/main/java/net/mcreator/poopmen/block/PoopwoodBlock.java",
+          "src/main/resources/assets/poopmen/models/item/poopwood.json"
+        ]
+      }
+    },
+    {
+      "name": "Poopmen",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopmen",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/poopmen_spawn_egg.json",
+          "src/main/java/net/mcreator/poopmen/entity/PoopmenEntity.java",
+          "src/main/resources/data/poopmen/forge/biome_modifier/poopmen_biome_modifier.json",
+          "src/main/java/net/mcreator/poopmen/client/renderer/PoopmenRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "Poopforest",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopforest",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/worldgen/placed_feature/poopforest_tree.json",
+          "src/main/resources/data/poopmen/worldgen/configured_feature/poopforest_tree.json",
+          "src/main/resources/data/poopmen/worldgen/biome/poopforest.json"
+        ]
+      }
+    },
+    {
+      "name": "Pooppixar",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pooppixar",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/pooppixar.json",
+          "src/main/java/net/mcreator/poopmen/item/PooppixarItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Obertka",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obertka",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/obertka.json",
+          "src/main/java/net/mcreator/poopmen/item/ObertkaItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Candis",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candis",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poopmen/item/CandisItem.java",
+          "src/main/resources/assets/poopmen/models/item/candis.json"
+        ]
+      }
+    },
+    {
+      "name": "Candismimi",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candismimi",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Candi",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candi",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/candi.json",
+          "src/main/resources/assets/poopmen/models/block/candi.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/candi.json",
+          "src/main/java/net/mcreator/poopmen/block/CandiBlock.java",
+          "src/main/resources/assets/poopmen/blockstates/candi.json"
+        ]
+      }
+    },
+    {
+      "name": "Klenovisirop",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "klenovisirop",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poopmen/fluid/types/KlenovisiropFluidType.java",
+          "src/main/resources/assets/poopmen/models/block/klenovisirop.json",
+          "src/main/java/net/mcreator/poopmen/item/KlenovisiropItem.java",
+          "src/main/resources/assets/poopmen/blockstates/klenovisirop.json",
+          "src/main/java/net/mcreator/poopmen/block/KlenovisiropBlock.java",
+          "src/main/java/net/mcreator/poopmen/fluid/KlenovisiropFluid.java",
+          "src/main/resources/assets/poopmen/models/item/klenovisirop_bucket.json"
+        ]
+      }
+    },
+    {
+      "name": "Candiforest",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candiforest",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/worldgen/configured_feature/candiforest_tree.json",
+          "src/main/resources/data/poopmen/worldgen/biome/candiforest.json",
+          "src/main/resources/data/poopmen/worldgen/placed_feature/candiforest_tree.json"
+        ]
+      }
+    },
+    {
+      "name": "Candiworld",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candiworld",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/dimension_type/candiworld.json",
+          "src/main/java/net/mcreator/poopmen/block/CandiworldPortalBlock.java",
+          "src/main/java/net/mcreator/poopmen/world/teleporter/CandiworldPortalShape.java",
+          "src/main/resources/assets/poopmen/models/item/candiworld.json",
+          "src/main/resources/data/poopmen/dimension/candiworld.json",
+          "src/main/resources/assets/poopmen/blockstates/candiworld_portal.json",
+          "src/main/resources/assets/poopmen/models/block/candiworld_portal_ns.json",
+          "src/main/resources/assets/poopmen/models/block/candiworld_portal_ew.json",
+          "src/main/java/net/mcreator/poopmen/world/dimension/CandiworldDimension.java",
+          "src/main/java/net/mcreator/poopmen/world/teleporter/CandiworldTeleporter.java",
+          "src/main/java/net/mcreator/poopmen/item/CandiworldItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Candiol",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candiol",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/recipes/candiol.json"
+        ]
+      }
+    },
+    {
+      "name": "Poopcandi",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopcandi",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poopmen/block/PoopcandiBlock.java",
+          "src/main/resources/assets/poopmen/blockstates/poopcandi.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/poopcandi.json",
+          "src/main/resources/assets/poopmen/models/item/poopcandi.json",
+          "src/main/resources/assets/poopmen/models/block/poopcandi.json"
+        ]
+      }
+    },
+    {
+      "name": "Poopmenshop",
+      "type": "villagerprofession",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poopmenshop",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/textures/entity/villager/profession/poopmenshop.png.mcmeta"
+        ]
+      }
+    },
+    {
+      "name": "Rt",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/recipes/rt.json"
+        ]
+      }
+    },
+    {
+      "name": "Candidolor",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candidolor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/candidolor.json",
+          "src/main/java/net/mcreator/poopmen/item/CandidolorItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Oo",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "oo",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Te",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "te",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/recipes/te.json"
+        ]
+      }
+    },
+    {
+      "name": "Karamel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "karamel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/poopmen/block/KaramelBlock.java",
+          "src/main/resources/assets/poopmen/models/block/karamel.json",
+          "src/main/resources/assets/poopmen/models/item/karamel.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/karamel.json",
+          "src/main/resources/assets/poopmen/blockstates/karamel.json"
+        ]
+      }
+    },
+    {
+      "name": "Dfore",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dfore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/worldgen/configured_feature/dfore.json",
+          "src/main/resources/data/poopmen/loot_tables/blocks/dfore.json",
+          "src/main/resources/assets/poopmen/blockstates/dfore.json",
+          "src/main/resources/data/poopmen/forge/biome_modifier/dfore_biome_modifier.json",
+          "src/main/resources/assets/poopmen/models/block/dfore.json",
+          "src/main/java/net/mcreator/poopmen/block/DforeBlock.java",
+          "src/main/resources/data/poopmen/worldgen/placed_feature/dfore.json",
+          "src/main/resources/assets/poopmen/models/item/dfore.json"
+        ]
+      }
+    },
+    {
+      "name": "Karamelniyles",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "karamelniyles",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/poopmen/worldgen/configured_feature/karamelniyles_tree.json",
+          "src/main/resources/data/poopmen/worldgen/placed_feature/karamelniyles_tree.json",
+          "src/main/resources/data/poopmen/worldgen/biome/karamelniyles.json"
+        ]
+      }
+    },
+    {
+      "name": "Iriska",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iriska",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/poopmen/models/item/iriska.json",
+          "src/main/resources/assets/poopmen/blockstates/wall_iriska.json",
+          "src/main/resources/assets/poopmen/blockstates/iriska.json",
+          "src/main/resources/assets/poopmen/models/block/iriska.json",
+          "src/main/java/net/mcreator/poopmen/block/IriskaBlock.java",
+          "src/main/resources/data/poopmen/loot_tables/blocks/iriska.json",
+          "src/main/java/net/mcreator/poopmen/block/WallIriskaBlock.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:Pooppixar"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~CUSTOM:Klenovisirop"
+    ],
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~CUSTOM:Poopblok",
+      "~CUSTOM:Candi",
+      "~Blocks.DIRT#0",
+      "~Blocks.GRASS"
+    ],
+    "ITEMS:minecraft:piglin_loved": [
+      "~CUSTOM:Candidolor"
+    ],
+    "BIOMES:minecraft:has_structure/village_plains": [
+      "~CUSTOM:Karamelniyles"
+    ],
+    "BLOCKS:minecraft:ceiling_hanging_signs": [
+      "~CUSTOM:Iriska"
+    ],
+    "BLOCKS:minecraft:wall_hanging_signs": [
+      "~CUSTOM:Iriska.wall"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item_group.poopmen.poop": "Poop",
+      "block.poopmen.poopblok": "Poopblok",
+      "block.poopmen.poopflore": "Poop flore",
+      "block.poopmen.poopwood": "Poop wood",
+      "item.poopmen.poopmen_spawn_egg": "Poopmen Spawn Egg",
+      "entity.poopmen.poopmen": "Poopmen",
+      "biome.poopmen.poopforest": "Poop forest",
+      "item.poopmen.pooppixar": "Poop pixar",
+      "item.poopmen.obertka": "Obertka",
+      "item.poopmen.candis": "Candis",
+      "item_group.poopmen.candismimi": "Candismimi",
+      "block.poopmen.candi": "Candi",
+      "fluid_type.poopmen.klenovisirop": "med",
+      "item.poopmen.klenovisirop_bucket": "med Bucket",
+      "fluid.poopmen.klenovisirop": "med",
+      "block.poopmen.klenovisirop": "med",
+      "biome.poopmen.candiforest": "Candi forest",
+      "item.poopmen.candiworld": "Candiworld Portal Igniter",
+      "block.poopmen.poopcandi": "Poop and candi",
+      "entity.minecraft.villager.poopmen.poopmenshop": "Poop men shop",
+      "item.poopmen.candidolor": "Candi dolor",
+      "block.poopmen.karamel": "Karamel",
+      "block.poopmen.dfore": "Dfore",
+      "biome.poopmen.karamelniyles": "Karamelniyl es",
+      "block.poopmen.iriska": "ириска"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModBiomes.java",
+      "src/main/java/net/mcreator/poopmen/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModWoodTypes.java",
+      "src/main/java/net/mcreator/poopmen/mixin/BlockEntityTypeAccessor.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModFluids.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModFluidTypes.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModVillagerProfessions.java",
+      "src/main/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModTrades.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModBlocks.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModItems.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModEntityRenderers.java",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModEntities.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/poopmen/PoopmenMod.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/net/mcreator/poopmen/init/PoopmenModTabs.java",
+      "src/main/resources/poopmen.mixins.json"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "poopmen",
+    "modName": "poopmen",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.poopmen"
+  },
+  "mcreatorVersion": 202600114619
+}

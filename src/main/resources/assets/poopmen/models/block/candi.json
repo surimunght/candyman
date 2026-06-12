@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "up": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "north": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "east": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "south": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "west": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww",
+    "particle": "poopmen:block/wtcpvti2w2swogw4w4840804wcg0ww"
+  },
+  "render_type": "solid"
+}

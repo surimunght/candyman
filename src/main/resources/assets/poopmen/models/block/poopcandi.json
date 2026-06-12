@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "poopmen:block/io",
+    "up": "poopmen:block/ty",
+    "north": "poopmen:block/s",
+    "east": "poopmen:block/s",
+    "south": "poopmen:block/s",
+    "west": "poopmen:block/s",
+    "particle": "poopmen:block/io"
+  },
+  "render_type": "solid"
+}

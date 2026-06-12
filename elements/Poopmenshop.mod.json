@@ -1,0 +1,16 @@
+{
+  "_fv": 85,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Poop men shop",
+    "pointOfInterest": {
+      "value": "CUSTOM:Poopcandi"
+    },
+    "actionSound": {
+      "value": "ambient.nether_wastes.mood"
+    },
+    "hat": "Full",
+    "professionTextureFile": "2026-05-16_13-15-58.png",
+    "zombifiedProfessionTextureFile": "0e6198ae309511f0963400155dfe8a02_cbd249e16d0c11f0963900155dfe8a02.png"
+  }
+}

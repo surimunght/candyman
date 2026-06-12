@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "poopmen:candiforest",
+  "features": "poopmen:dfore",
+  "step": "underground_ores"
+}

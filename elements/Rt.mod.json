@@ -1,0 +1,49 @@
+{
+  "_fv": 85,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": "CUSTOM:Candi"
+      },
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": "CUSTOM:Poopflore"
+      },
+      {
+        "value": "CUSTOM:Poopwood"
+      },
+      {
+        "value": "CUSTOM:Poopflore"
+      },
+      {
+        "value": "CUSTOM:Poopblok"
+      },
+      {
+        "value": "CUSTOM:Poopblok"
+      },
+      {
+        "value": "CUSTOM:Poopblok"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Poopcandi"
+    },
+    "name": "rt",
+    "namespace": "mod"
+  }
+}

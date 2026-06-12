@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "poopmen:block/kaka",
+    "up": "poopmen:block/kaka",
+    "north": "poopmen:block/kaka",
+    "east": "poopmen:block/kaka",
+    "south": "poopmen:block/kaka",
+    "west": "poopmen:block/kaka",
+    "particle": "poopmen:block/kaka"
+  },
+  "render_type": "solid"
+}

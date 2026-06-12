@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "poopmen:block/candiworld_portal_ew"
+    },
+    "axis=x": {
+      "model": "poopmen:block/candiworld_portal_ns"
+    }
+  }
+}

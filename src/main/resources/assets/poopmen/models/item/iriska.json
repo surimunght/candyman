@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "poopmen:item/smart_crop_516x290"
+  },
+  "render_type": "translucent"
+}

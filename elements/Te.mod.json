@@ -1,0 +1,49 @@
+{
+  "_fv": 85,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": "CUSTOM:Candis"
+      },
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Obertka"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Candidolor"
+    },
+    "name": "te",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "poopmen:obertka"
+    },
+    "b": {
+      "item": "poopmen:candi"
+    },
+    "c": {
+      "item": "poopmen:poopflore"
+    },
+    "d": {
+      "item": "poopmen:poopwood"
+    },
+    "e": {
+      "item": "poopmen:poopblok"
+    }
+  },
+  "result": {
+    "item": "poopmen:poopcandi",
+    "count": 1
+  }
+}
